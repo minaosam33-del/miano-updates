@@ -1,8 +1,8 @@
 {
-   "versionCode": 19,
-   "versionName": "1.19",
-   "url": "https://github.com/minaosam33-del/miano-updates",
-   "sha256": "bee6d34b20762cc87254cb658b631bd927fc403225dfc7d964d5f8aa52c2f87a",
-   "bytes": 13161993,
-   "notes": "نسخة ١٫١٩: قانون وعود حقيقيين، مكتبة أصوات، مفضلة، تسجيل متعدد التراكات"
+  "versionCode": 21,
+  "versionName": "1.21",
+  "url": "https://github.com/minaosam33-del/miano-updates/releases/download/v1.21/miano-1.21.apk",
+  "sha256": "1efb2dd076e5dab86660a89d864568fc643540859637caf9a9fead8d64e84431",
+  "bytes": 13161993,
+  "notes": "نسخة ١٫٢١: تصميم جديد للشاشة والإعدادات، قانون وعود حقيقيين، مكتبة أصوات، تسجيل متعدد التراكات"
 }
